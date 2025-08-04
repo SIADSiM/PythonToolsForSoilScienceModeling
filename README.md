@@ -1,4 +1,5 @@
 # Python Tools For Soil Science Modeling
+[![DOI](https://zenodo.org/badge/1032108916.svg)](https://doi.org/10.5281/zenodo.16740513)
 
 This repository provides a collection of Python modules for soil science applications, emphasizing soil moisture dynamics, infiltration, nutrient cycling, and soil respiration. The routines are designed to leverage Python’s data science and GIS ecosystem, using NumPy, SciPy, and rasterio where relevant. All algorithms strictly follow scientific references to ensure accuracy and reproducibility.
 
