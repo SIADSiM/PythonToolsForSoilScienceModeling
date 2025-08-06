@@ -1,5 +1,6 @@
 # Python Tools For Soil Science Modeling
 [![DOI](https://zenodo.org/badge/1032108916.svg)](https://doi.org/10.5281/zenodo.16740513)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FSIADSiM%2FPythonToolsForSoilScienceModeling.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FSIADSiM%2FPythonToolsForSoilScienceModeling?ref=badge_shield)
 
 This repository provides a collection of Python modules for soil science applications, emphasizing soil moisture dynamics, infiltration, nutrient cycling, and soil respiration. The routines are designed to leverage Python’s data science and GIS ecosystem, using NumPy, SciPy, and rasterio where relevant. All algorithms strictly follow scientific references to ensure accuracy and reproducibility.
 
@@ -209,6 +210,9 @@ This project is licensed under a custom non-commercial license.
 * ❌ **Commercial use is strictly prohibited without a separate license.**
 
 For commercial licensing inquiries, please contact me at ** s i a d s i m @ g m a i l . c o m  **.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FSIADSiM%2FPythonToolsForSoilScienceModeling.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FSIADSiM%2FPythonToolsForSoilScienceModeling?ref=badge_large)
 
 ## 📑 References
 
